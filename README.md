@@ -26,13 +26,14 @@ npm run preview
 
 ## GitHub Pages
 
-Для проекта [mattgrabar/FUTURE_SPACE](https://github.com/mattgrabar/FUTURE_SPACE) предусмотрена публикация из папки `docs` ветки `main`.
+[Открыть FUTURE SPACE](https://mattgrabar.github.io/FUTURE_SPACE/)
 
-1. Откройте [Settings → Pages](https://github.com/mattgrabar/FUTURE_SPACE/settings/pages).
-2. В разделе Build and deployment выберите Deploy from a branch, ветку `main` и папку `/docs`, затем нажмите Save.
-3. После завершения публикации откройте [FUTURE SPACE](https://mattgrabar.github.io/FUTURE_SPACE/).
+В `main` находятся исходники и копия сборки в `docs`. Для сайта используется корень ветки `gh-pages`. При публикации новой версии обновляйте обе ветки. Публикация из одной только `main` автоматически не запускается.
 
-После изменений выполните `npm run build:pages` и отправьте обновлённую папку `docs` вместе с исходниками в ветку `main`. Команда проверяет типы, создаёт сборку и проверяет пути к скриптам, стилям, изображениям и шрифтам.
+1. В ветке `main` выполните `npm ci` и `npm run build:pages`. Команда проверяет типы, создаёт сборку и проверяет пути к скриптам, стилям, изображениям и шрифтам.
+2. Отправьте обновлённую папку `docs` вместе с исходниками в `main`.
+3. Скопируйте содержимое `docs`, включая `.nojekyll`, в корень ветки `gh-pages` и отправьте коммит. Папки `assets` и `images` должны находиться рядом с `index.html`.
+4. После публикации откройте сайт и проверьте запуск экскурсии.
 
 ## Функции и управление
 
